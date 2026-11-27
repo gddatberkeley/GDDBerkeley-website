@@ -1,0 +1,30 @@
+<style>
+.donor-wall { max-width: 720px; margin: 0 auto; }
+.donor-semester { margin-bottom: 1.5rem; }
+.donor-tier { margin-bottom: 1.75rem; }
+.donor-tier-name { color: var(--orange1); font-size: 1.4rem; margin-bottom: 0.5rem; }
+.donor-tier-amount { color: #005486; font-size: 1rem; margin-left: 0.4rem; }
+.donor-names { list-style: none; padding: 0; margin: 0; }
+.donor-names li { margin: 0.25rem 0; }
+.donor-tier.top .donor-tier-name { font-size: 1.8rem; font-weight: 800; }
+.donor-tier.top .donor-names li { font-weight: 700; font-size: 1.25rem; }
+</style>
+<div class="donor-wall">
+{{- with .Site.Data.donors.semester }}
+  <h3 class="donor-semester">{{ . }}</h3>
+{{- end }}
+{{- $first := true }}
+{{- range .Site.Data.donors.tiers }}
+  {{- if .donors }}
+  <div class="donor-tier{{ if $first }} top{{ end }}">
+    <h3 class="donor-tier-name">{{ .name }}{{ with .amount }}<span class="donor-tier-amount">({{ . }})</span>{{ end }}</h3>
+    <ul class="donor-names">
+      {{- range .donors }}
+      <li>{{ . }}</li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- $first = false }}
+  {{- end }}
+{{- end }}
+</div>

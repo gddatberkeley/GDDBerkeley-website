@@ -1,122 +1,186 @@
 [
     {
-        "name": "Cassidy",
-        "title": "Co-President",
-        "image": "Cassidy.png",
+        "name": "Darren Ting",
+        "title": "President",
+        "image": "DarrenT.jpg",
+        "quote": "\"Do not go crazy a lot. It's a waste of time.\" - Ron Padgett",
+        "bio": "Hi! I'm Darren, the current president. I'm a 4th year dissociated CS major, and I love talking about indie games and vocaloid music. Hope to see you around!",
+        "roles": ["officer"]
+    },
+    {
+        "name": "Laurier Ke",
+        "title": "Vice President",
+        "image": "Laurier.jpg",
+        "quote": "",
+        "bio": "HELLO I’m Laurier (he/him). I’m studying Cognitive Science + Data Science and the vice president here at GDD. Some of the games I like are Halo Reach, Stardew, Ultrakill and Signalis. I do mostly programming for games and my art skills are very lacking, so I would love to meet artists passionate about games (feel free to reach out)!",
+        "roles": ["officer"]
+    },
+    {
+        "name": "Emma Galler",
+        "title": "Social Media",
+        "image": "Emma.jpg",
+        "quote": "",
+        "bio": "Hello! I’m Emma (she/her)! I’m a sophomore majoring in English, and when I’m not doing this, I’m writing for the Daily Cal and Theater4Charity! I love focusing on games as storytelling avenues on both ends of the spectrum; I’ve got the same passion for lengthy reading-heavy JRPGS that I do for textless, experience-focused narratives! Go play Final Fantasy VI and Super Metroid. Also I do social media. The horrors of Instagram dot com. *shudders*",
+        "roles": ["officer"]
+    },
+    {
+        "name": "Evelyn",
+        "title": "Graphic Designer & Treasurer",
+        "image": "",
         "quote": "",
         "bio": "",
         "roles": ["officer"]
     },
     {
-        "name": "Darren",
-        "title": "Co-President",
-        "image": "DarrenT.jpg",
+        "name": "Luisa Ochoa",
+        "title": "Event Coordinator & Industry Outreach",
+        "image": "Luisa.png",
         "quote": "",
-        "bio": "Hi all! I’m Darren (he/they), and I’m a 3rd year studying Computer Science (frown). I’m one of the co-presidents here, and I do all the boring stuff basically. In my free time I’m either daydreaming, wearing my headphones, or napping; and if I’m lucky, I’d be doing all three at once. I like Vocaloid music and Vivid Bad Squad! For games I do design, programming, and music/sound!",
+        "bio": "Hey! I’m Luisa (she/her) and I’m a junior transfer studying Media Studies here at Cal. I am one of your event coordinators and I look forward to meeting y’all. I have been studying game development & design at my local cc’s for the past couple years and have experience in Unreal & Maya! I love horror games, especially indie ones, & my favorite games are Ju-on the Grunge, Texas Chainsaw Massacre, & Halo Combat Evolved. If you ever want recommendations or want to recommend me anything, don’t be scared to!",
         "roles": ["officer"]
     },
     {
-        "name": "Luisa",
-        "title": "Event Coordinator",
-        "image": "Luisa.png",
-        "quote": "", 
-        "bio": "Hey! I’m Luisa (she/her) and I’m a junior transfer studying Media Studies here at Cal. I am one of your event coordinators and I look forward to meeting y’all. I have been studying game development & design at my local cc’s for the past couple years and have experience in Unreal & Maya! I love horror games, especially indie ones, & my favorite games are Ju-on the Grunge, Texas Chainsaw Massacre, & Halo Combat Evolved. If you ever want recommendations or want to recommend me anything, don’t be scared to!",
+        "name": "Karina",
+        "title": "Graphic Designer",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["officer"]
+    },
+    {
+        "name": "Kiran Sinha",
+        "title": "Public Relations",
+        "image": "KiranSinha.png",
+        "quote": "\"never put off until tomorrow what can be done today\" -sensei wu",
+        "bio": "Yo I'm Kiran, and I'm a sophomore studying Mechanical Engineering. I'm the public relations officer, so I'm responsible for sending out the weekly messages and communicating about our meetings. I can't pick a favorite game, but some games that I think are underrated are Inscryption, Henry Stickmin, and Celeste (though the game I play the most is easily Minecraft).",
         "roles": ["officer"]
     },
     {
         "name": "Maddox",
         "title": "Event Coordinator",
-        "image": "Maddox.png",
-        "quote": "", 
-        "bio": "Hello, I’m Maddox (he/him) and I study Environmental Science here at UC Berkeley. I’m also a freshman, but don’t tell anyone that. I’m one of the club’s event coordinators, meaning that I’m responsible for helping schedule and manage all the fun things that the club does. If the question of which games I like the best is ever begged, the undeniable GOATS are Pizza Tower, Plants vs Zombies, and Pizza Tower (again). I mostly just develop games - which is just a fancy way of saying that any programmers or artists willing to help me create a game would be appreciated (wink wink). Outside of games, I’m also a huge fan of risking being eaten by a bear while camping.",
+        "image": "Maddox.webp",
+        "quote": "Always remember: NEVER give a robot 'EVIL ROBOT JUICE'.",
+        "bio": "Hello, I’m Maddox (he/him) and I study Environmental Science as a sophomore here at UC Berkeley. I’m one of the club’s event coordinators, meaning that I’m responsible for helping schedule and manage all the fun things that the club does. If the question of which games I like the best is ever begged, the undeniable GOATS are Pizza Tower, Plants vs Zombies, and Pizza Tower (again). I mostly just develop games - which is just a fancy way of saying that any programmers or artists willing to help me create a game would be appreciated (wink wink). Outside of games, I’m also a huge fan of risking being eaten by a bear while camping.",
         "roles": ["officer"]
     },
     {
-        "name": "Alyn",
+        "name": "Nathan Nguyen",
         "title": "Graphic Designer",
-        "image": "Alyn.png",
+        "image": "Nathan.jpg",
         "quote": "",
-        "bio": "Helo helo, I’m Alyn (any) and I’m a 4th year studying Mechanical Engineering. I’m the graphic designer and historian for GDD. I like single player open world games like RDR2, Skyrim, etc, some platformers like Blasphemous, Hollow Knight, and I am also a Childe Tartaglia truther. On games I tend to take an artist role but am also trying to get better at the programming aspect. I also dabble in reading manhwas/mangas, listening to music, drawing, and 3D modeling",
+        "bio": "Hi I'm Nathan! I'm a second year astrophysics and physics major and I'm one of the graphic designers for GDD. I really love indie games with cool artstyles! Some of my favorites are Monster Prom, Don't Starve Together, Cult of the Lamb, and Tangle Tower. Besides that I really like drawing, playing TTRPGs (MASKS a new generation is my favorite!) and hiking, so feel free to talk to me about any of that!",
         "roles": ["officer"]
     },
     {
-        "name": "Pateel",
+        "name": "Siena",
         "title": "Graphic Designer",
-        "image": "Pateel.jpg",
+        "image": "Siena.jpg",
         "quote": "",
-        "bio": "Hi everyone!!! My name is Pateel (she/her), I’m a 4th year studying Cognitive science and Computer science! It’s my first year on the board doing graphic design for GDD! Some of my favorite games are Omori, Final Fantasy (the whole franchise atp), and PJSK. Recently i’ve been playing Persona 3 Reload and Love and Deepspace! I work on games both as a programmer and artist, as I hope to go into the industry after graduation(jump scare🙁). Non gaming related; I love cats, cooking/baking, music(army, carat, moa, atiniy👁️) and animation+ comics + illustration :3 Can’t wait to meet you all at events this year!! :D",
+        "bio": "hi im siena im an environmental biology major and i like to draw and talk about drawing :))",
         "roles": ["officer"]
     },
     {
-        "name": "Laurier",
-        "title": "Industry Outreach",
-        "image": "Laurier.jpg",
+        "name": "Thayra",
+        "title": "Social Media",
+        "image": "",
         "quote": "",
-        "bio": "HELLO I’m Laurier (he/him). I’m studying Cognitive Science + Data Science. I’m the Industry outreach here at GDD, so let me know if there’s any speaker you would like to hear from and I’ll try to reach out to them! Some of the games I like are Halo Reach, Stardew, Ultrakill and Signalis. I do mostly programming for games and my art skills are very lacking, so I would love to meet artists passionate about games (feel free to reach out)!",
+        "bio": "",
         "roles": ["officer"]
     },
     {
-        "name": "Johnny",
+        "name": "Wesley",
         "title": "Webmaster",
-        "image": "Johnny.png",
+        "image": "",
         "quote": "",
-        "bio": "Hi I’m Johnny(he/him)and I’m a junior senior in data science. I took the decal last semester as a programmer and it was a lot of fun, highly recommend. Also, I’m the webmaster lol. I play popular games like fortnite and valorant!",
+        "bio": "Hello I'm wesley and i love minecraft",
         "roles": ["officer"]
     },
     {
-        "name": "Kiran",
-        "title": "Public Relations",
-        "image": "KiranSinha.png",
+        "name": "David",
+        "title": "Historian",
+        "image": "",
         "quote": "",
-        "bio": "Yo I’m Kiran (he/him) and I’m a freshman studying Mechanical Engineering! I’m the public relations guy for the club, so I’ll be sending out most of the announcements and information and such. The games I have the most hours in are easily Minecraft and Terraria, but that’s not 100% fair because those games you never really “finish.” Some of my other favorites are Deltarune, Celeste, Inscryption, Outer Wilds, and Henry Stickmin (though I could list like 10 others that are all tied for my top 3). I do mostly programming but I’m trying to learn art and sound design. My first engine was GameMaker, so to any GameMaker fans I respect you.",
+        "bio": "",
         "roles": ["officer"]
+    },
+    {
+        "name": "Jin",
+        "title": "Lead Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["facilitator"]
+    },
+    {
+        "name": "Justin",
+        "title": "Lead Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["facilitator"]
+    },
+    {
+        "name": "Joshua Almario",
+        "title": "Facilitator & Advisor",
+        "image": "joshua_almario.jpg",
+        "quote": "If every porkchop were perfect, we wouldn't have hot dogs.",
+        "bio": "",
+        "roles": ["facilitator"]
     },
     {
         "name": "Jackie Dai",
-        "title": "Lead Facilitator & Mentor",
+        "title": "Facilitator",
         "image": "jackie_dai.jpg",
         "quote": "'Theory is when you know everything but nothing works. Practice is when everything works but no one knows why. In [my head], theory and practice are combined: Nothing works and no one knows why.'",
-        "bio": "I'm a 3rd year CS major leading the GDD decal this year. In addition to leading the decal, I'm also a mentor in the party system. In the little free time I have, I enjoy badminton, photography, and my electric skateboard. Here's my insta: @apple_oww",
-        "roles": ["mentor", "facilitator"]
-    },
-    {
-        "name": "Joshua",
-        "title": "Lead Facilitator",
-        "image": "joshua_almario.jpg",
-        "quote": "If every porkchop were perfect, we wouldn't have hot dogs.",
-        "bio": "Hello! I'm Josh, a sophomore studying EECS and a lead facilitator for the Game Design and Development Decal! Teaching is a great way for me to share the joys (and frustrations) of game development with other people, and I hope to meet you all through the club and Decal and lament about gacha games!",
+        "bio": "",
         "roles": ["facilitator"]
     },
     {
-        "name": "Shibo Jiang",
-        "title": "Decal Facilitator",
-        "image": "Shibo_Jiang.jpg",
-        "quote": "Boba is mid",
-        "bio": "Hey everyone! I'm Shibo, a senior studying CS. I took the game development decal last semester and had an absolute blast. It was so much fun, in fact, that I decided to come back and be a facilitator this time around! When I'm not diving into code, you can find me on my guitar or playing games like Apex Legends or Dead by Daylight. Overall, I look forward to meeting all the new decal students and I hope I can help make this a memorable experience as it was for me.",
+        "name": "Nidhii Marar",
+        "title": "Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
         "roles": ["facilitator"]
     },
     {
-        "name": "Darren Ting",
-        "title": "Lead Mentor",
-        "image": "darren_ting.jpg",
-        "quote": "'...yet my arm continues to safeguard the porcelain cup.'",
-        "bio": "Hi everyone! I'm Darren, I'm a sophomore studying Computer Science. I've always wanted to make games, and I hope to inspire others to share that passion. I hope that by joining the club you'll get to find a new interest (or grow your ability) in one of the many roles of game development! See you soon!",
-        "roles": ["mentor"]
-    },
-    {
-        "name": "Sabrina Kuang",
-        "title": "Decal Facilitator",
-        "image": "sabrina_kuang.jpg",
-        "quote": "\"Don't wish it were easier, wish you were better.\" – Chief, Animal Crossing.",
-        "bio": "Hihi! I'm a 3rd year EECS major who likes to draw. If I'm not on my Stardew farm (Krobus ♥), you can probably catch me screaming on overcooked. PLEASE NO HADES 2 SPOILERS!!! ",
+        "name": "El",
+        "title": "Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
         "roles": ["facilitator"]
     },
     {
-        "name": "Viktor Mooren",
-        "title": "Decal Facilitator",
-        "image": "Viktor_Mooren.jpg",
-        "quote": "\"and the universe said I love you because you are love.\"",
-        "bio": "Hi there! I'm a 3rd year studying Computer Science with a Philosophy minor. Originally from London, UK, I spend most of my days trying to come to grips with American customs such as Costco Hotdogs and \"Wyoming\". I can't wait to be teaching the Decal!",
+        "name": "Jonathan Cao",
+        "title": "Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["facilitator"]
+    },
+    {
+        "name": "Karyss",
+        "title": "Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["facilitator"]
+    },
+    {
+        "name": "Leon",
+        "title": "Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["facilitator"]
+    },
+    {
+        "name": "Milan",
+        "title": "Facilitator",
+        "image": "",
+        "quote": "",
+        "bio": "",
         "roles": ["facilitator"]
     }
 ]

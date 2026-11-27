@@ -1,122 +1,40 @@
-{{ range $staff_members := .Site.Data.staff }}
-
-    {{ $img := (printf "%s/%s" ($.Get "src") (.image)) }}
-    {{ $name := (.name) }}
-    {{ $title := (.title) }}
-    {{ $roles := (.roles) }}
-    {{ $bio := (.bio) }}
-    {{ $quote := (.quote) }}
-
-    {{ if and (not .IsDir) (in $roles ($.Get "role")) }}
-        {{ $role := ($.Get "role") }}
-        {{ if or (eq (.image) "nil") (eq (.image) "") }}
-            <div class="col">
-                <div class="row justify-content-center xs-sp-bot">
-                    <div class="img-container text-wrap" style="position: relative; padding: 0;">
-                        <img class="staff-member-img img-fluid px-0" id="{{ $name }}-{{ $role }}-staff-img" src="/images/gddicon.png" alt="..." onmouseenter="showBioQuote(this)" style="object-fit: cover; border-radius: 20px;">
-                        <div class="overflow-auto hide-scrollbar" id="{{ $name }}-{{ $role }}-staff-bq" onmouseleave="hideBioQuote(this)" style="visibility: hidden; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; background-color: rgba(105, 105, 105, 0.7); border-radius: 20px;">
-                            <div class="col-sm">
-                                <div class="row">
-                                    <p><b>Bio: </b>{{ $bio }}</p>
-                                </div>
-                                <div class="row">
-                                    <p><b>Quote: </b>{{ $quote }}</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="row">
-                    <p class="p-0 m-0"><b>{{ $name }}</b></p>
-                </div>
-                <div class="row">
-                    <p class="staff-title">{{ $title }}</p>
-                </div>
-            </div>
-        {{ else }}
-            {{/* Try asset pipeline first (existing behavior), then fall back to static images, then default icon */}}
-            {{ $assetPath := $img }}
-            {{ $staticRel := printf "/images/Officers/Spring2026OfficerImages/%s" (.image) }}
-            {{ $staticFS := printf "/static/images/Officers/Spring2026OfficerImages/%s" (.image) }}
-
-            {{ if and $assetPath (fileExists (printf "assets/%s" $assetPath)) }}
+{{/*
+Staff cards for one role. Usage: {{<staff_mem src="gdrive/staff" role="officer">}}
+Photo lookup order: assets/<src>/<image>, then static/images/Officers/Spring2026OfficerImages/<image>, then the GDD icon.
+Clicking a card opens the popup in static/staff.js.
+*/}}
+{{ $role := .Get "role" }}
+{{ $assetDir := .Get "src" }}
+{{ range .Site.Data.staff }}
+    {{ if in .roles $role }}
+        {{ $src := "/images/gddicon.png" }}
+        {{ if and .image (ne .image "nil") }}
+            {{ $assetPath := printf "%s/%s" $assetDir .image }}
+            {{ $staticPath := printf "/images/Officers/Spring2026OfficerImages/%s" .image }}
+            {{ if fileExists (printf "assets/%s" $assetPath) }}
                 {{ with resources.Get $assetPath }}
-                    {{ with . | resources.Fingerprint "sha512" }}
-                        <div class="col">
-                            <div class="row justify-content-center xs-sp-bot">
-                                <div class="img-container text-wrap" style="position: relative; padding: 0;">
-                                    <img class="staff-member-img img-fluid px-0" id="{{ $name }}-{{ $role }}-staff-img" src="{{ .RelPermalink }}" alt="..." onmouseenter="showBioQuote(this)" style="object-fit: cover; border-radius: 20px;">
-                                    <div class="overflow-auto hide-scrollbar" id="{{ $name }}-{{ $role }}-staff-bq" onmouseleave="hideBioQuote(this)" style="visibility: hidden; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; background-color: rgba(105, 105, 105, 0.7); border-radius: 20px;">
-                                        <div class="col-sm">
-                                            <div class="row">
-                                                <p><b>Bio: </b>{{ $bio }}</p>
-                                            </div>
-                                            <div class="row">
-                                                <p><b>Quote: </b>{{ $quote }}</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <p class="p-0 m-0"><b>{{ $name }}</b></p>
-                            </div>
-                            <div class="row">
-                                <p class="staff-title">{{ $title }}</p>
-                            </div>
-                        </div>
-                    {{ end }}
+                    {{ $src = (. | resources.Fingerprint "sha512").RelPermalink }}
                 {{ end }}
-            {{ else if fileExists $staticFS }}
-                <div class="col">
-                    <div class="row justify-content-center xs-sp-bot">
-                        <div class="img-container text-wrap" style="position: relative; padding: 0;">
-                            <img class="staff-member-img img-fluid px-0" id="{{ $name }}-{{ $role }}-staff-img" src="{{ $staticRel }}" alt="..." onmouseenter="showBioQuote(this)" style="object-fit: cover; border-radius: 20px;">
-                            <div class="overflow-auto hide-scrollbar" id="{{ $name }}-{{ $role }}-staff-bq" onmouseleave="hideBioQuote(this)" style="visibility: hidden; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; background-color: rgba(105, 105, 105, 0.7); border-radius: 20px;">
-                                <div class="col-sm">
-                                    <div class="row">
-                                        <p><b>Bio: </b>{{ $bio }}</p>
-                                    </div>
-                                    <div class="row">
-                                        <p><b>Quote: </b>{{ $quote }}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <p class="p-0 m-0"><b>{{ $name }}</b></p>
-                    </div>
-                    <div class="row">
-                        <p class="staff-title">{{ $title }}</p>
-                    </div>
-                </div>
+            {{ else if fileExists (printf "/static%s" $staticPath) }}
+                {{ $src = $staticPath }}
             {{ else }}
-                {{ warnf "image not found: %s" (.image) }}
-                <div class="col">
-                    <div class="row justify-content-center xs-sp-bot">
-                        <div class="img-container text-wrap" style="position: relative; padding: 0;">
-                            <img class="staff-member-img img-fluid px-0" id="{{ $name }}-{{ $role }}-staff-img" src="/images/gddicon.png" alt="..." onmouseenter="showBioQuote(this)" style="object-fit: cover; border-radius: 20px;">
-                            <div class="overflow-auto hide-scrollbar" id="{{ $name }}-{{ $role }}-staff-bq" onmouseleave="hideBioQuote(this)" style="visibility: hidden; position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1; background-color: rgba(105, 105, 105, 0.7); border-radius: 20px;">
-                                <div class="col-sm">
-                                    <div class="row">
-                                        <p><b>Bio: </b>{{ $bio }}</p>
-                                    </div>
-                                    <div class="row">
-                                        <p><b>Quote: </b>{{ $quote }}</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <p class="p-0 m-0"><b>{{ $name }}</b></p>
-                    </div>
-                    <div class="row">
-                        <p class="staff-title">{{ $title }}</p>
-                    </div>
-                </div>
+                {{ warnf "image not found: %s" .image }}
             {{ end }}
         {{ end }}
+        <div class="col">
+            <div class="staff-card staff-card-clickable" role="button" tabindex="0"
+                data-name="{{ .name }}" data-title="{{ .title }}" data-img="{{ $src }}"
+                data-bio="{{ .bio }}" data-quote="{{ .quote }}">
+                <div class="row justify-content-center xs-sp-bot">
+                    <img class="staff-member-img img-fluid px-0" src="{{ $src }}" alt="{{ .name }}">
+                </div>
+                <div class="row">
+                    <p class="p-0 m-0"><b>{{ .name }}</b></p>
+                </div>
+                <div class="row">
+                    <p class="staff-title">{{ .title }}</p>
+                </div>
+            </div>
+        </div>
     {{ end }}
 {{ end }}

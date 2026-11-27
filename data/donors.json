@@ -1,0 +1,20 @@
+{
+  "_comment": "Tiers are listed highest first. Tiers with no donors are hidden. The highest tier that has donors is shown in bold.",
+  "semester": "Fall '26",
+  "tiers": [
+    { "name": "Master Tier", "amount": "$600+", "donors": ["Bacon Matter-Dardi", "Anonymous"] },
+    { "name": "Diamond Tier", "amount": "$300+", "donors": [] },
+    { "name": "Platinum Tier", "amount": "$200+", "donors": [] },
+    { "name": "Gold Tier", "amount": "$100+", "donors": ["GoGamingBears TwoElectricBoogaloo"] },
+    {
+      "name": "Supporters",
+      "amount": "",
+      "donors": [
+        "Maddox Fendors",
+        "Yik Suen Lung",
+        "Go Bears!",
+        "Anonymous"
+      ]
+    }
+  ]
+}
