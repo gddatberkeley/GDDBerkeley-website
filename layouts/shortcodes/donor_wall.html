@@ -1,13 +1,37 @@
 <style>
-.donor-wall { max-width: 720px; margin: 0 auto; }
-.donor-semester { margin-bottom: 1.5rem; }
-.donor-tier { margin-bottom: 1.75rem; }
-.donor-tier-name { color: var(--orange1); font-size: 1.4rem; margin-bottom: 0.5rem; }
-.donor-tier-amount { color: #005486; font-size: 1rem; margin-left: 0.4rem; }
-.donor-names { list-style: none; padding: 0; margin: 0; }
-.donor-names li { margin: 0.25rem 0; }
-.donor-tier.top .donor-tier-name { font-size: 1.8rem; font-weight: 800; }
-.donor-tier.top .donor-names li { font-weight: 700; font-size: 1.25rem; }
+.donor-wall {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 1.75rem;
+    background-color: #DCF1FE;
+    border-radius: 20px;
+}
+.donor-semester { margin: 0 0 1.25rem; }
+.donor-tier {
+    background: #fff;
+    border-radius: 16px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 6px rgba(0, 84, 134, 0.12);
+}
+.donor-tier:last-child { margin-bottom: 0; }
+.donor-tier-name { color: var(--orange1); font-size: 1.3rem; margin: 0 0 0.6rem; }
+.donor-names {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem 1.5rem;
+}
+.donor-tier.top { border: 3px solid #F5C35B; }
+.donor-tier.top .donor-tier-name { font-size: 1.7rem; font-weight: 800; }
+.donor-tier.top .donor-names li { font-weight: 700; font-size: 1.2rem; }
+@media (max-width: 600px) {
+    .donor-wall { padding: 1rem; }
+    .donor-tier { padding: 0.9rem; }
+}
 </style>
 <div class="donor-wall">
 {{- with .Site.Data.donors.semester }}
@@ -17,7 +41,7 @@
 {{- range .Site.Data.donors.tiers }}
   {{- if .donors }}
   <div class="donor-tier{{ if $first }} top{{ end }}">
-    <h3 class="donor-tier-name">{{ .name }}{{ with .amount }}<span class="donor-tier-amount">({{ . }})</span>{{ end }}</h3>
+    <h3 class="donor-tier-name">{{ .name }}</h3>
     <ul class="donor-names">
       {{- range .donors }}
       <li>{{ . }}</li>
