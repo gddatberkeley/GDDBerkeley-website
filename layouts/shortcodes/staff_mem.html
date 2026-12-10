@@ -1,21 +1,30 @@
 {{/*
 Staff cards for one role. Usage: {{<staff_mem src="gdrive/staff" role="officer">}}
-Photo lookup order: assets/<src>/<image>, then static/images/Officers/Spring2026OfficerImages/<image>, then the GDD icon.
+Photo lookup order: assets/<src>/<image>, then each folder in $staticDirs below (static/images/Officers/<folder>/<image>), then the GDD icon.
+To add a new photo folder, append its name to $staticDirs.
 Clicking a card opens the popup in static/staff.js.
 */}}
 {{ $role := .Get "role" }}
 {{ $assetDir := .Get "src" }}
+{{ $staticDirs := slice "Spring2026OfficerImages" "Fall2026FacilitatorImages" }}
 {{ range .Site.Data.staff }}
     {{ if in .roles $role }}
         {{ $src := "/images/gddicon.png" }}
         {{ if and .image (ne .image "nil") }}
             {{ $assetPath := printf "%s/%s" $assetDir .image }}
-            {{ $staticPath := printf "/images/Officers/Spring2026OfficerImages/%s" .image }}
+            {{ $img := .image }}
+            {{ $staticPath := "" }}
+            {{ range $staticDirs }}
+                {{ $candidate := printf "/images/Officers/%s/%s" . $img }}
+                {{ if and (eq $staticPath "") (fileExists (printf "/static%s" $candidate)) }}
+                    {{ $staticPath = $candidate }}
+                {{ end }}
+            {{ end }}
             {{ if fileExists (printf "assets/%s" $assetPath) }}
                 {{ with resources.Get $assetPath }}
                     {{ $src = (. | resources.Fingerprint "sha512").RelPermalink }}
                 {{ end }}
-            {{ else if fileExists (printf "/static%s" $staticPath) }}
+            {{ else if ne $staticPath "" }}
                 {{ $src = $staticPath }}
             {{ else }}
                 {{ warnf "image not found: %s" .image }}

@@ -1,29 +1,96 @@
+{{/*
+Scrolling "marquee" of every game, four cards visible at a time in a single row.
+Used on the home page and the club page via {{<games_random>}}.
+- Order is shuffled on every page load.
+- Pauses on hover/keyboard focus; no animation (plain horizontal scroll) if the visitor prefers reduced motion.
+- Without JavaScript it falls back to a normal horizontally scrollable row.
+*/}}
 <style>
-.game-widget {
-    display: none;
+.gdd-marquee {
+    max-width: 1040px;
+    margin: 0 auto;
+    overflow-x: auto;
+    padding: 20px 0;
+    container-type: inline-size;
+}
+.gdd-marquee.is-running {
+    overflow: hidden;
+}
+.gdd-marquee-track {
+    --gap: 40px;
+    --card: 230px;
+    display: flex;
+    width: max-content;
+}
+/* on narrower screens shrink the cards so four still fit in one row (never below 150px) */
+@supports (width: 1cqw) {
+    .gdd-marquee-track {
+        --gap: clamp(12px, 4cqw, 40px);
+        --card: clamp(150px, calc((100cqw - 3 * var(--gap)) / 4), 230px);
+    }
+}
+.gdd-marquee.is-running .gdd-marquee-track {
+    animation: gdd-marquee var(--marquee-duration, 120s) linear infinite;
+}
+.gdd-marquee.is-running:hover .gdd-marquee-track,
+.gdd-marquee.is-running:focus-within .gdd-marquee-track {
+    animation-play-state: paused;
+}
+.gdd-marquee .game-widget {
+    flex: 0 0 var(--card);
+    width: var(--card);
+    margin-right: var(--gap);
+}
+.gdd-marquee .game-widget img {
+    width: var(--card);
+    height: var(--card);
+}
+/* the track holds two identical copies of the list, so moving by half of it loops seamlessly */
+@keyframes gdd-marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
 }
 </style>
-<script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const hiddenElements = document.querySelectorAll('.game-widget');
-        const shownElements = [];
-
-        while (shownElements.length < 3) {
-            const randomIndex = Math.floor(Math.random() * hiddenElements.length);
-            const randomElement = hiddenElements[randomIndex];
-            // console.log(randomElement);
-
-            if (!shownElements.includes(randomElement)) {
-                shownElements.push(randomElement);
-                randomElement.style.display = 'block';
-            }
-        }
-    });
-</script>
-<div class="games-container" style="justify-content: space-evenly;">
+<div class="gdd-marquee" id="gdd-marquee">
+    <div class="gdd-marquee-track">
 {{ range .Site.Data.games }}
     {{ range .games }}
-        {{ partial "game.html" . }}
+        <div class="game-widget">
+            <a target="_blank" href='{{ .link }}'>
+                <img src='{{ with .image }}{{ . }}{{ else }}/images/gddicon.png{{ end }}' alt='{{ .name }}' loading="lazy" decoding="async" />
+                <p>{{ .name }}</p>
+            </a>
+        </div>
     {{ end }}
 {{ end }}
+    </div>
 </div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const marquee = document.getElementById('gdd-marquee');
+        const track = marquee.querySelector('.gdd-marquee-track');
+        const cards = Array.from(track.children);
+        if (cards.length === 0) return;
+
+        for (let i = cards.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [cards[i], cards[j]] = [cards[j], cards[i]];
+        }
+        cards.forEach(card => track.appendChild(card));
+
+        // Accessibility: respect reduced-motion, and do nothing if there is nothing to scroll
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || cards.length <= 4) return;
+
+        // Second copy for the seamless loop; hide it from screen readers and the tab order
+        cards.forEach(card => {
+            const copy = card.cloneNode(true);
+            copy.setAttribute('aria-hidden', 'true');
+            copy.querySelector('a').setAttribute('tabindex', '-1');
+            track.appendChild(copy);
+        });
+
+        // marquee speed
+        marquee.style.setProperty('--marquee-duration', (track.scrollWidth / 2 / 60) + 's');
+        marquee.classList.add('is-running');
+    });
+</script>

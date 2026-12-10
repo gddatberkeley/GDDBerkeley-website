@@ -32,14 +32,6 @@
         "roles": ["officer"]
     },
     {
-        "name": "Karina Santiago",
-        "title": "Graphic Designer",
-        "image": "",
-        "quote": "",
-        "bio": "",
-        "roles": ["officer"]
-    },
-    {
         "name": "Kiran Sinha",
         "title": "Public Relations",
         "image": "KiranSinha.png",
@@ -64,6 +56,14 @@
         "roles": ["officer"]
     },
     {
+        "name": "Evelyn Ji",
+        "title": "Graphic Designer & Treasurer",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["officer"]
+    },
+    {
         "name": "Siena Encarnacion",
         "title": "Graphic Designer",
         "image": "Siena.jpg",
@@ -72,16 +72,16 @@
         "roles": ["officer"]
     },
     {
-        "name": "Thayra Dominguez",
-        "title": "Social Media",
+        "name": "Karina Santiago",
+        "title": "Graphic Designer",
         "image": "",
         "quote": "",
         "bio": "",
         "roles": ["officer"]
     },
     {
-        "name": "Evelyn Ji",
-        "title": "Graphic Designer & Treasurer",
+        "name": "Thayra Dominguez",
+        "title": "Social Media",
         "image": "",
         "quote": "",
         "bio": "",
