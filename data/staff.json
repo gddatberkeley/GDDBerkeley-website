@@ -24,14 +24,6 @@
         "roles": ["officer"]
     },
     {
-        "name": "Evelyn",
-        "title": "Graphic Designer & Treasurer",
-        "image": "",
-        "quote": "",
-        "bio": "",
-        "roles": ["officer"]
-    },
-    {
         "name": "Luisa Ochoa",
         "title": "Event Coordinator & Industry Outreach",
         "image": "Luisa.png",
@@ -40,7 +32,7 @@
         "roles": ["officer"]
     },
     {
-        "name": "Karina",
+        "name": "Karina Santiago",
         "title": "Graphic Designer",
         "image": "",
         "quote": "",
@@ -56,7 +48,7 @@
         "roles": ["officer"]
     },
     {
-        "name": "Maddox",
+        "name": "Maddox Fendors",
         "title": "Event Coordinator",
         "image": "Maddox.webp",
         "quote": "Always remember: NEVER give a robot 'EVIL ROBOT JUICE'.",
@@ -72,7 +64,7 @@
         "roles": ["officer"]
     },
     {
-        "name": "Siena",
+        "name": "Siena Encarnacion",
         "title": "Graphic Designer",
         "image": "Siena.jpg",
         "quote": "",
@@ -80,7 +72,7 @@
         "roles": ["officer"]
     },
     {
-        "name": "Thayra",
+        "name": "Thayra Dominguez",
         "title": "Social Media",
         "image": "",
         "quote": "",
@@ -88,7 +80,15 @@
         "roles": ["officer"]
     },
     {
-        "name": "Wesley",
+        "name": "Evelyn Ji",
+        "title": "Graphic Designer & Treasurer",
+        "image": "",
+        "quote": "",
+        "bio": "",
+        "roles": ["officer"]
+    },
+    {
+        "name": "Wesley Tan",
         "title": "Webmaster",
         "image": "",
         "quote": "",
@@ -96,91 +96,110 @@
         "roles": ["officer"]
     },
     {
-        "name": "David",
+        "name": "Justin Lee",
+        "title": "Webmaster",
+        "image": "JustinJ.jpg",
+        "quote": "\"What?\" - Joe Biden",
+        "bio": "Hey, it's me, it's Justin. 4th year Data Science major and DeCal lead facilitator! If you still see me playing Gacha games, it's because I'm a big Korean voice actor enthusiast. And I mean BIG",
+        "roles": ["officer"]
+    },
+    {
+        "name": "David Gonzalez",
         "title": "Historian",
         "image": "",
         "quote": "",
         "bio": "",
         "roles": ["officer"]
     },
+
+
+
     {
-        "name": "Jin",
+        "name": "Jinjeong Kim",
         "title": "Lead Facilitator",
-        "image": "",
+        "image": "Jin.jpg",
         "quote": "",
-        "bio": "",
+        "bio": "Hi, I’m Jin, a senior in Chemical Engineering. All about disco – Disco Elysium, Discopup, disco… music? It’s a vibe.",
         "roles": ["facilitator"]
     },
     {
-        "name": "Justin",
+        "name": "Justin Lee",
         "title": "Lead Facilitator",
-        "image": "",
-        "quote": "",
-        "bio": "",
+        "image": "JustinJ.jpg",
+        "quote": "\"What?\" - Joe Biden",
+        "bio": "Hi, I’m Justin, a 4th year studying Data Science. Ex-Gacha addict currently in rehab through Roguelikes and Minecraft Modpacks. I’m also always listening to music, there’s no genre I’m not knowledgable in… (except country)",
         "roles": ["facilitator"]
     },
     {
         "name": "Joshua Almario",
         "title": "Facilitator & Advisor",
-        "image": "joshua_almario.jpg",
+        "image": "JoshuaA.jpg",
         "quote": "If every porkchop were perfect, we wouldn't have hot dogs.",
-        "bio": "",
+        "bio": "Hi! I’m Josh, a fourth-year studying EECS. Crow lover and RPG lover also. Unfortunate, but proud victim to number-go-up slop. Feral for good character designs.",
         "roles": ["facilitator"]
     },
     {
         "name": "Jackie Dai",
         "title": "Facilitator",
-        "image": "jackie_dai.jpg",
+        "image": "jackie.jpeg",
         "quote": "'Theory is when you know everything but nothing works. Practice is when everything works but no one knows why. In [my head], theory and practice are combined: Nothing works and no one knows why.'",
-        "bio": "",
+        "bio": "Hey I’m Jackie, a super senior studying computer science. I enjoy destiny and soul games. I also play badminton",
+        "roles": ["facilitator"]
+    },
+    {
+        "name": "Darren Ting",
+        "title": "Facilitator",
+        "image": "DarrenT.jpg",
+        "quote": "\"Do not go crazy a lot. It's a waste of time.\" - Ron Padgett",
+        "bio": "Hi, I’m Darren (again)! I’m a 4th year studying CS. Silly resident Vocaloid/rhythm game fan; that’s me! Always looking for new indie games… and napping.",
         "roles": ["facilitator"]
     },
     {
         "name": "Nidhii Marar",
         "title": "Facilitator",
-        "image": "",
+        "image": "Nidhii.jpg",
         "quote": "",
-        "bio": "",
+        "bio": "I’m Nidhii, a sophomore data science major and chocolate milk addict! I really like animated masterpiece shows like Arcane and Spider-Verse trilogy (the obsession has gotten so deep I’m starting to learn digital art :D)",
         "roles": ["facilitator"]
     },
     {
-        "name": "El",
+        "name": "Elaine Liu",
         "title": "Facilitator",
-        "image": "",
+        "image": "El.jpeg",
         "quote": "",
-        "bio": "",
+        "bio": "Hello! I’m El, a super senior (unc 🥀) studying Environmental Sciences and Data Science. Bug catcher in code and in the field. If you have 6 hours to spare, ask me about Minecraft, axolotls, insects, or botany :) ",
         "roles": ["facilitator"]
     },
     {
         "name": "Jonathan Cao",
         "title": "Facilitator",
-        "image": "",
+        "image": "Jonathan.jpg",
         "quote": "",
-        "bio": "",
+        "bio": "Hi! I’m Jonathan, a third year CS major. I yap too much about bikes and trains. Probably still stuck on a Silksong boss when you are reading this.",
         "roles": ["facilitator"]
     },
     {
-        "name": "Karyss",
+        "name": "Karyss Park",
         "title": "Facilitator",
-        "image": "",
+        "image": "Karyss.jpg",
         "quote": "",
-        "bio": "",
+        "bio": "Hi, I’m Karyss, a fourth year English major & Journalism minor! My mottos are “never let them know your next move” & “let’s unlearn shame together,” as Jerma985 probably said. I love all kinds of music, drawing, superheroes, & RPGs (FIRE EMBLEM), & I enjoy trying new things! I’m also a playlist-making addict, & collect grainy goofy gaming clips from the 2000s^^",
         "roles": ["facilitator"]
     },
     {
-        "name": "Leon",
+        "name": "Leon Chiricescu",
         "title": "Facilitator",
-        "image": "",
+        "image": "Leon.png",
         "quote": "",
-        "bio": "",
+        "bio": "I’m Leon! 3rd year undeclared. I love Voronoi diagrams, Tetris, THE FINALS, Guilty Gear, and foraging for berries around campus. Currently learning piano.",
         "roles": ["facilitator"]
     },
     {
-        "name": "Milan",
+        "name": "Milan Lin",
         "title": "Facilitator",
-        "image": "",
+        "image": "Milan.jpg",
         "quote": "",
-        "bio": "",
+        "bio": "Hi, I’m Milan, a third year student studying physics and data science! I’m hungry like all the time. Also currently in the middle of like 7 games right now :)",
         "roles": ["facilitator"]
     }
 ]
