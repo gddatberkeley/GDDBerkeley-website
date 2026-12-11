@@ -189,6 +189,9 @@ main {
 }
 
 .bjwinner-widget img {
+  width: 300px;
+  height: 240px;
+  max-width: 100%;
   border-radius: 20px;
   object-fit: cover;
 }
@@ -442,7 +445,8 @@ footer h5 {
   }
 
   /* Bear Jams Page */
-  .bjwinner-descrip {
+  .bjwinner-descrip,
+  .bjwinner-note {
     font-size: 16px;
   }
 
@@ -576,7 +580,8 @@ footer h5 {
   }
 
   /* == Bear Jams Page == */
-  .bjwinner-descrip {
+  .bjwinner-descrip,
+  .bjwinner-note {
     font-size: 16px;
   }
 
